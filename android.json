@@ -1,0 +1,12 @@
+{
+  "build": 11,
+  "version": "1.0.0 (11)",
+  "minBuild": 0,
+  "notes": [
+    "Звонки прямо из чата: 📞 и 🎥, своя панель",
+    "Эмодзи и GIF в чатах, «О чате», галочки прочтения",
+    "Почта обновляется сама, Диск: порядок и «Поделиться»"
+  ],
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley.apk",
+  "page": "https://vozduhzoom.github.io/hive-app/android/"
+}
