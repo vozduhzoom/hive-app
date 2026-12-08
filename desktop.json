@@ -1,0 +1,25 @@
+{
+  "version": "1.0.2",
+  "notes": "Изменение и закрепление сообщений, поиск по беседе, архив и «без звука», новые беседы, управление участниками, гифки, звонок из чата, «Прикрепить с Диска», Диск как папка на компьютере.",
+  "pub_date": "2026-12-08T07:45:48.617Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eFJXN0M5V2JIZEl4eXcrM1JkdCtxZFFnVEVicjZGL3JOdGcwdmRxYXJ0bS9oSTNwcmFRUzRIekNxa04wRS9rVHMwSEhZT0kzVHhNaWZjNTZsdHpWc3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1OTMzCWZpbGU6UGFybGV5XzEuMC4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMgplaXB2bU8vODJFRWFLWUNwbTlUSkxuaDVIYlFVRktxRnNwOWZUb3hQVmE0REtqdjh5OU9mTm0wNGhBWWlMSzNQRlRXaGh5UU1haWFyV1EyUTZycDJCUT09Cg==",
+      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_x64-setup.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eFMxNVhUV3dhWjlNa0s0N1VXM3oxT1c3UFJxRkJucUthY2VlYlJXUTFUc003b01QSjI0SFhaYjdZOUtoV0ZkUlBsaUlOVXQ5OWcyT2YrV01ZRTRHb2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1OTAwCWZpbGU6UGFybGV5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMgpHY1BUdXo4Y29Ld3Q5RVQ5VytUMU5BTStxNTluaVd1MjY2cVUxODk5VFU4RmF3eUNZbHdCNGJtVlZhbUh6bXAvZ3F6UTdNa204K0I2aVBLUmhONWVCZz09Cg==",
+      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eFMxNVhUV3dhWjlNa0s0N1VXM3oxT1c3UFJxRkJucUthY2VlYlJXUTFUc003b01QSjI0SFhaYjdZOUtoV0ZkUlBsaUlOVXQ5OWcyT2YrV01ZRTRHb2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE1OTAwCWZpbGU6UGFybGV5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMgpHY1BUdXo4Y29Ld3Q5RVQ5VytUMU5BTStxNTluaVd1MjY2cVUxODk5VFU4RmF3eUNZbHdCNGJtVlZhbUh6bXAvZ3F6UTdNa204K0I2aVBLUmhONWVCZz09Cg==",
+      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley.app.tar.gz"
+    }
+  },
+  "downloads": {
+    "windows": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_x64-setup.exe",
+    "mac": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_universal.dmg",
+    "windowsSize": "3,6 МБ",
+    "macSize": "9,1 МБ"
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Parley для компьютера</title>
+<style>
+  :root { --navy: #15213A; --honey: #F4B740; --paper: #F4F1EA; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--paper); color: var(--navy); }
+  main { max-width: 520px; margin: 0 auto; padding: 40px 24px 48px; text-align: center; }
+  img.icon { width: 112px; height: 112px; }
+  h1 { font-size: 30px; margin: 16px 0 6px; }
+  .sub { color: #5b6477; margin: 0 0 28px; line-height: 1.4; }
+  .buttons { display: grid; gap: 10px; }
+  a.button { display: block; background: #fff; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px;
+             padding: 16px; border-radius: 14px; border: 2px solid var(--navy); }
+  a.button.main { background: var(--navy); color: #fff; }
+  a.button small { display: block; font-weight: 400; font-size: 13px; opacity: .75; margin-top: 2px; }
+  .version { color: #5b6477; font-size: 14px; margin: 12px 0 28px; }
+  h2 { font-size: 17px; text-align: left; margin: 22px 0 8px; }
+  ol { text-align: left; background: #fff; border-radius: 16px; padding: 16px 16px 16px 38px; line-height: 1.5; margin: 0; }
+  li { margin: 5px 0; }
+  .note { color: #5b6477; font-size: 14px; line-height: 1.45; text-align: left; margin-top: 20px; }
+  b { color: var(--navy); }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="Parley">
+  <h1>Parley для компьютера</h1>
+  <p class="sub">Почта, чаты, встречи и диск вашей компании — на Windows и Mac</p>
+  <div class="buttons">
+    <a class="button" id="win" href="https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_x64-setup.exe">
+      Скачать для Windows<small id="win-size">Windows 10 и 11 · 3,6 МБ</small></a>
+    <a class="button" id="mac" href="https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_universal.dmg">
+      Скачать для Mac<small id="mac-size">macOS 11 и новее, Intel и Apple Silicon · 9,1 МБ</small></a>
+  </div>
+  <p class="version" id="version">Версия 1.0.2</p>
+
+  <h2>Windows</h2>
+  <ol>
+    <li>Откройте скачанный <b>Parley_…_x64-setup.exe</b>.</li>
+    <li>Если появится синее окно «Windows защитил ваш компьютер», нажмите <b>«Подробнее»</b> → <b>«Выполнить в любом случае»</b>.</li>
+    <li>Parley установится и запустится. Войдите рабочей почтой — откроется браузер, нажмите <b>«Разрешить доступ»</b>.</li>
+  </ol>
+
+  <h2>Mac</h2>
+  <ol>
+    <li>Откройте скачанный <b>Parley_…_universal.dmg</b> и перетащите Parley в «Программы».</li>
+    <li>Запустите Parley из «Программ» и войдите рабочей почтой.</li>
+  </ol>
+
+  <p class="note">Parley запускается вместе с компьютером и живёт в трее — так приходят уведомления о письмах и сообщениях.
+    Новые версии приложение ставит само. Войти можно только с рабочей почтой компании.</p>
+</main>
+<script>
+  // версия и ссылки — из desktop.json, чтобы страница не отставала от выпуска
+  fetch('../desktop.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (info) {
+    document.getElementById('version').textContent = 'Версия ' + info.version;
+    if (info.downloads) {
+      document.getElementById('win').href = info.downloads.windows;
+      document.getElementById('mac').href = info.downloads.mac;
+      if (info.downloads.windowsSize) document.getElementById('win-size').textContent = 'Windows 10 и 11 · ' + info.downloads.windowsSize;
+      if (info.downloads.macSize) document.getElementById('mac-size').textContent = 'macOS 11 и новее, Intel и Apple Silicon · ' + info.downloads.macSize;
+    }
+  }).catch(function () {});
+  // своя система — кнопкой первой и тёмной
+  var mac = /Mac/.test(navigator.platform || navigator.userAgent);
+  var first = document.getElementById(mac ? 'mac' : 'win');
+  first.classList.add('main');
+  first.parentNode.insertBefore(first, first.parentNode.firstChild);
+</script>
+</body>
+</html>
