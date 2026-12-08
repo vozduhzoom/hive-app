@@ -1,11 +1,11 @@
 {
-  "build": 15,
-  "version": "1.0.0 (15)",
+  "build": 16,
+  "version": "1.0.0 (16)",
   "minBuild": 0,
   "notes": [
+    "Календарь — новая вкладка: месяц, неделя, день, список",
     "Пуши с полным текстом сообщения",
-    "Шапка чата как в Telegram: звонок, видео и поиск — в профиле",
-    "Поиск по сообщениям, правка и закрепление, архив чатов"
+    "Шапка чата как в Telegram, поиск по сообщениям"
   ],
   "url": "https://vozduhzoom.github.io/hive-app/android/Parley.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
