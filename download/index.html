@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Скачать Parley</title>
+<style>
+  :root { --navy: #15213A; --honey: #F4B740; --paper: #F4F1EA; --muted: #5b6477; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--paper); color: var(--navy); }
+  header { background: var(--navy); color: #fff; text-align: center; padding: 44px 24px 92px; }
+  header img { width: 104px; height: 104px; background: var(--paper); border-radius: 28px; padding: 6px; }
+  header h1 { font-size: 34px; margin: 14px 0 6px; }
+  header p { margin: 0; color: rgba(255,255,255,.75); font-size: 17px; }
+  main { max-width: 880px; margin: -64px auto 0; padding: 0 20px 48px; }
+  .grid { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: -7px; }
+  .card { -webkit-flex: 1 1 190px; flex: 1 1 190px; margin: 7px; display: flex; flex-direction: column; align-items: center; gap: 6px; background: #fff; border-radius: 18px;
+          padding: 24px 16px 18px; text-decoration: none; color: var(--navy); box-shadow: 0 6px 24px rgba(21,33,58,.10);
+          border: 2px solid transparent; transition: transform .15s, border-color .15s; }
+  .card:hover { transform: translateY(-2px); border-color: var(--honey); }
+  .card.mine { border-color: var(--honey); }
+  .card svg { width: 44px; height: 44px; margin-bottom: 6px; }
+  .card .name { font-size: 19px; font-weight: 700; }
+  .card .what { color: var(--muted); font-size: 13px; text-align: center; min-height: 34px; }
+  .card .go { margin-top: 10px; background: var(--navy); color: #fff; font-weight: 700; padding: 10px 18px; border-radius: 12px; }
+  .card.mine .go { background: var(--honey); color: var(--navy); }
+  .card .ver { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .tag { font-size: 11px; font-weight: 700; color: var(--navy); background: var(--honey); border-radius: 8px; padding: 2px 8px; visibility: hidden; }
+  .card.mine .tag { visibility: visible; }
+  .note { max-width: 620px; margin: 28px auto 0; text-align: center; color: var(--muted); font-size: 14px; line-height: 1.5; }
+  .note a { color: var(--navy); }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <h1>Скачать Parley</h1>
+  <p>Почта, чаты, встречи и диск вашей компании — на телефоне и компьютере</p>
+</header>
+<main>
+  <div class="grid">
+    <a class="card" id="ios" href="https://apps.apple.com/ru/app/parley/id6842353147">
+      <span class="tag">Ваше устройство</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+      <span class="name">iPhone</span>
+      <span class="what">в App Store</span>
+      <span class="go">App Store</span>
+      <span class="ver" id="ios-ver">&nbsp;</span>
+    </a>
+    <a class="card" id="android" href="../android/">
+      <span class="tag">Ваше устройство</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M6 6h12M6 18h12"/></svg>
+      <span class="name">Android</span>
+      <span class="what">установочный файл APK</span>
+      <span class="go">Скачать</span>
+      <span class="ver" id="android-ver">&nbsp;</span>
+    </a>
+    <a class="card" id="win" href="https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_x64-setup.exe">
+      <span class="tag">Ваше устройство</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <span class="name">Windows</span>
+      <span class="what">Windows 10 и 11</span>
+      <span class="go">Скачать</span>
+      <span class="ver" id="win-ver">&nbsp;</span>
+    </a>
+    <a class="card" id="mac" href="https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.2/Parley_1.0.2_universal.dmg">
+      <span class="tag">Ваше устройство</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="4" y="4" width="16" height="11" rx="2"/><path d="M2 19h20l-2-4H4z"/></svg>
+      <span class="name">Mac</span>
+      <span class="what">macOS 11 и новее, Intel и Apple Silicon</span>
+      <span class="go">Скачать</span>
+      <span class="ver" id="mac-ver">&nbsp;</span>
+    </a>
+  </div>
+  <p class="note">
+    Войти можно только с рабочей почтой компании.<br>
+    Как установить на компьютер — <a href="../desktop/">подробно по шагам</a>, на Android — <a href="../android/">здесь</a>.
+    Новые версии приложение покажет и поставит само.
+  </p>
+</main>
+<script>
+  function load(file, apply) {
+    fetch('../' + file, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(apply).catch(function () {});
+  }
+  function text(id, value) { document.getElementById(id).textContent = value; }
+  // версии и ссылки — из файлов версий, страница не отстаёт от выпусков
+  load('appstore.json', function (i) { text('ios-ver', 'Версия ' + i.version); if (i.url) document.getElementById('ios').href = i.url; });
+  load('android.json', function (i) { text('android-ver', 'Версия ' + i.version); if (i.page) document.getElementById('android').href = i.page; });
+  load('desktop.json', function (i) {
+    text('win-ver', 'Версия ' + i.version + (i.downloads && i.downloads.windowsSize ? ' · ' + i.downloads.windowsSize : ''));
+    text('mac-ver', 'Версия ' + i.version + (i.downloads && i.downloads.macSize ? ' · ' + i.downloads.macSize : ''));
+    if (i.downloads) { document.getElementById('win').href = i.downloads.windows; document.getElementById('mac').href = i.downloads.mac; }
+  });
+  // своё устройство — первой карточкой и с пометкой
+  var ua = navigator.userAgent || '';
+  var mine = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+    : /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'win' : /Mac/.test(ua) ? 'mac' : null;
+  if (mine) {
+    var card = document.getElementById(mine);
+    card.classList.add('mine');
+    card.parentNode.insertBefore(card, card.parentNode.firstChild);
+  }
+</script>
+</body>
+</html>
