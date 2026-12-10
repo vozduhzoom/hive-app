@@ -27,11 +27,11 @@
   <img class="icon" src="icon.png" alt="Parley">
   <h1>Parley для Android</h1>
   <p class="sub">Почта, чаты, встречи и диск вашей компании</p>
-  <a class="button" id="download" href="Parley.apk?v=11">Скачать для Android</a>
-  <p class="version" id="version">Версия 1.0.0 (11) · 2,8 МБ</p>
+  <a class="button" id="download" href="Parley-20.apk">Скачать для Android</a>
+  <p class="version" id="version">Версия 1.0.0 (20) · 3 МБ</p>
   <ol>
     <li>Нажмите <b>«Скачать для Android»</b> и подождите, пока файл загрузится.</li>
-    <li>Откройте скачанный <b>Parley.apk</b> — из уведомления браузера или из «Загрузок».</li>
+    <li>Откройте скачанный файл <b id="file">Parley-20.apk</b> — нажмите на уведомление браузера о загрузке. Если открываете из «Загрузок», берите файл <b>с самым большим номером</b>: старые версии оттуда лучше удалить, иначе легко поставить прежнюю.</li>
     <li>Если телефон спросит, разрешите установку из этого браузера: <b>«Настройки» → «Разрешить из этого источника»</b>, вернитесь назад.</li>
     <li>Нажмите <b>«Установить»</b> (или «Обновить», если Parley уже стоит). Вход и данные сохранятся.</li>
   </ol>
@@ -41,7 +41,10 @@
   // номер версии и ссылка — из android.json, чтобы страница не отставала от файла
   fetch('../android.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (info) {
     document.getElementById('version').textContent = 'Версия ' + info.version;
-    document.getElementById('download').href = 'Parley.apk?v=' + info.build;
+    // у каждой версии своё имя файла: в «Загрузках» не перепутать новую со старой
+    var file = 'Parley-' + info.build + '.apk';
+    document.getElementById('download').href = file;
+    document.getElementById('file').textContent = file;
   }).catch(function () {});
 </script>
 </body>
