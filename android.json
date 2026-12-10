@@ -1,12 +1,12 @@
 {
-  "build": 20,
-  "version": "1.0.0 (20)",
+  "build": 22,
+  "version": "1.0.22",
   "minBuild": 19,
   "notes": [
-    "Несколько профилей: разные компании или логины — переключение по аватару",
-    "Уведомления со всех профилей",
-    "Диск: «Открыть доступ…» коллеге или по почте"
+    "Поле «Кому» в письме нажимается целиком, с подсказкой",
+    "В настройках телефона видно номер версии (1.0.22)",
+    "Полоска обновления больше не закрывает «Отправить»"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-20.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-22.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
