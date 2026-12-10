@@ -1,12 +1,12 @@
 {
-  "build": 22,
-  "version": "1.0.22",
+  "build": 23,
+  "version": "1.0.23",
   "minBuild": 19,
   "notes": [
-    "Поле «Кому» в письме нажимается целиком, с подсказкой",
-    "В настройках телефона видно номер версии (1.0.22)",
-    "Полоска обновления больше не закрывает «Отправить»"
+    "Скриншот из буфера — кнопкой «Вставить» в чат и в письмо",
+    "Нажатие на цитату — к исходному сообщению",
+    "Поле «Кому» нажимается целиком"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-22.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-23.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
