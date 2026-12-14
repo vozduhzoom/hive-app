@@ -1,12 +1,12 @@
 {
-  "build": 23,
-  "version": "1.0.23",
+  "build": 24,
+  "version": "1.0.24",
   "minBuild": 19,
   "notes": [
+    "Диск: «Переименовать» для файлов и папок — ссылки и доступы сохраняются",
     "Скриншот из буфера — кнопкой «Вставить» в чат и в письмо",
-    "Нажатие на цитату — к исходному сообщению",
-    "Поле «Кому» нажимается целиком"
+    "Нажатие на цитату — к исходному сообщению"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-23.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-24.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
