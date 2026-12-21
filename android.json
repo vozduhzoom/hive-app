@@ -1,12 +1,12 @@
 {
-  "build": 30,
-  "version": "1.0.30",
+  "build": 31,
+  "version": "1.0.31",
   "minBuild": 19,
   "notes": [
-    "Скрепка в чате как в Telegram: фото со сжатием, без сжатия, документ",
-    "«Кто прочитал» своё сообщение в беседе",
-    "Диск: права доступа меняются нажатием на человека"
+    "Parley в меню «Поделиться»: в чат, письмом или на Диск",
+    "Большие файлы в письме уходят ссылкой с Диска",
+    "Скрепка в чате как в Telegram, «Кто прочитал»"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-30.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-31.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
