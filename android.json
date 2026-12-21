@@ -1,12 +1,12 @@
 {
-  "build": 28,
-  "version": "1.0.28",
+  "build": 29,
+  "version": "1.0.29",
   "minBuild": 19,
   "notes": [
-    "Длинные переписки удобно читать на телефоне",
-    "Оформление текста в чате, как в Telegram",
-    "Счётчик непрочитанного в других профилях"
+    "Диск: права доступа меняются нажатием на человека; в папке «только просмотр» — без «+»",
+    "Встречи: «Изменить» и «Удалить» в карточке",
+    "Почта: поиск адресата в другой раскладке, «Прикрепить» над клавиатурой"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-28.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-29.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
