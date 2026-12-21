@@ -1,12 +1,12 @@
 {
-  "build": 27,
-  "version": "1.0.27",
+  "build": 28,
+  "version": "1.0.28",
   "minBuild": 19,
   "notes": [
-    "Оформление текста в чате, как в Telegram: жирный, курсив, зачёркнутый, моноширинный, ссылка",
-    "Счётчик непрочитанного в других профилях, напоминания от всех профилей",
-    "Приглашения на встречи в письмах"
+    "Длинные переписки удобно читать на телефоне",
+    "Оформление текста в чате, как в Telegram",
+    "Счётчик непрочитанного в других профилях"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-27.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-28.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
