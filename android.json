@@ -1,12 +1,12 @@
 {
-  "build": 31,
-  "version": "1.0.31",
+  "build": 32,
+  "version": "1.0.32",
   "minBuild": 19,
   "notes": [
-    "Parley в меню «Поделиться»: в чат, письмом или на Диск",
-    "Большие файлы в письме уходят ссылкой с Диска",
-    "Скрепка в чате как в Telegram, «Кто прочитал»"
+    "«Пойду» на приглашения из Teams и от внешних организаторов",
+    "Нажатие на имя в письме — скопировать адрес или написать письмо",
+    "Parley в меню «Поделиться», большие файлы в письме — ссылкой"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-31.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-32.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
