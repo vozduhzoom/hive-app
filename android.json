@@ -1,12 +1,12 @@
 {
-  "build": 32,
-  "version": "1.0.32",
+  "build": 33,
+  "version": "1.0.33",
   "minBuild": 19,
   "notes": [
-    "«Пойду» на приглашения из Teams и от внешних организаторов",
-    "Нажатие на имя в письме — скопировать адрес или написать письмо",
-    "Parley в меню «Поделиться», большие файлы в письме — ссылкой"
+    "Картинки и миниатюры Диска грузятся бережнее — облако не перегружается",
+    "Большие файлы в письме уходят на Диск частями, с процентами",
+    "Копирование адреса в окне письма и в профиле"
   ],
-  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-32.apk",
+  "url": "https://vozduhzoom.github.io/hive-app/android/Parley-33.apk",
   "page": "https://vozduhzoom.github.io/hive-app/android/"
 }
