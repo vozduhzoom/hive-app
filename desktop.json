@@ -1,24 +1,24 @@
 {
-  "version": "1.0.16",
-  "notes": "Большие папки на Диске открываются бережно для облака: миниатюры — только видимые, не больше четырёх одновременно, из памяти.",
-  "pub_date": "2026-12-23T06:58:42.122Z",
+  "version": "1.0.17",
+  "notes": "Кнопка «Отправить» в развёрнутом окне письма снова на месте; фото и видео без сжатия уходят «документом».",
+  "pub_date": "2026-12-23T11:13:33.715Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eFV5YldiZlJCbEVWS3paZnFpQ2h6ZlVhZG5KRDJDWVR2dWRTclNFZm83dmZRQVNuNUZMSTFEc2pmTnltdWl6ZkhMTFlWdzRKYzd6N1ZFSUc1OHUrWVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA5MDQxCWZpbGU6UGFybGV5XzEuMC4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE2CnNoeCtkS0pURXprblFMZk83blM3UHgrYVBTdzNnLzdiUFA5ZnNPUi90c0NjVGErUnkwWXhLZ2UyRkZQNWg4QWkwWkhiL1BqbkhhMHdKNTIzRDNyS0N3PT0K",
-      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.16/Parley_1.0.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eGVlbWpDeHFKYldFVWNOakkrYTJ5akc1Y1Q5dkdpZ0taR3VEQnVkWTl1a3JoYWxJa1JVdlpCendRUm9nUzdneWxRc1VMZnAza3dTR3EraGpOMnhvMmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0MzkzCWZpbGU6UGFybGV5XzEuMC4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE3CkxRZlFWY1B1ZjRsQ0JqRGJtUXRxZE1wOXEwbU50ellVeEJncGlMeW1WNGRobGJ2S0tLRkdZU05IRUpaOWNNdHZ2Z2hMM1V0eFExbDBEQnZ2QTdEOUJRPT0K",
+      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.17/Parley_1.0.17_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eGRQZ3Z0dHB6YkxmM1NWUnk3TjhtNkdtZk1MMWllQk5tUndTVWJiOXRQdFNudHJFNUJuSUpkUXJycEpqcE1IWmVXbkVXM1crNldYRnRWc09YTzJyb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4OTIwCWZpbGU6UGFybGV5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMTYKNWtvR0R0V3VCZDBsRndCQ1lPN1VhSUJRWnBoSmR2Qms5MEFlV1NXN1V5MGZJTG1HZ3ZkUk0yR3BnMldOajd0SUNUdE9NUmlYWnQzOXo1OG9CT1FURHc9PQo=",
-      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.16/Parley.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eFRqbW1XUEdNanFlS0wyVzYxdE9ra1dKVTlINFJwMTNTVzJKaC84aHpnemRKRFNsVGt0OHBpS3hMaHZOUUJnL1FDNGFwN0gyZWo5RytZc3FITnc1ekFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0MjczCWZpbGU6UGFybGV5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMTcKWWRoUVJFVzRKUWpkTGhUWHdFckYyWTUwR1FFd0lJUTJ6WDZPcVF6UUFFakxxMzdJaTU3YTdab2Ezc2xMVHBxb3VLcHFRUmdSVElybkVSVERueVBkREE9PQo=",
+      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.17/Parley.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eGRQZ3Z0dHB6YkxmM1NWUnk3TjhtNkdtZk1MMWllQk5tUndTVWJiOXRQdFNudHJFNUJuSUpkUXJycEpqcE1IWmVXbkVXM1crNldYRnRWc09YTzJyb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA4OTIwCWZpbGU6UGFybGV5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMTYKNWtvR0R0V3VCZDBsRndCQ1lPN1VhSUJRWnBoSmR2Qms5MEFlV1NXN1V5MGZJTG1HZ3ZkUk0yR3BnMldOajd0SUNUdE9NUmlYWnQzOXo1OG9CT1FURHc9PQo=",
-      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.16/Parley.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRVBxMXY2Mmw0eFRqbW1XUEdNanFlS0wyVzYxdE9ra1dKVTlINFJwMTNTVzJKaC84aHpnemRKRFNsVGt0OHBpS3hMaHZOUUJnL1FDNGFwN0gyZWo5RytZc3FITnc1ekFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0MjczCWZpbGU6UGFybGV5LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjAuMTcKWWRoUVJFVzRKUWpkTGhUWHdFckYyWTUwR1FFd0lJUTJ6WDZPcVF6UUFFakxxMzdJaTU3YTdab2Ezc2xMVHBxb3VLcHFRUmdSVElybkVSVERueVBkREE9PQo=",
+      "url": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.17/Parley.app.tar.gz"
     }
   },
   "downloads": {
-    "windows": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.16/Parley_1.0.16_x64-setup.exe",
-    "mac": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.16/Parley_1.0.16_universal.dmg",
+    "windows": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.17/Parley_1.0.17_x64-setup.exe",
+    "mac": "https://github.com/vozduhzoom/hive-app/releases/download/desktop-v1.0.17/Parley_1.0.17_universal.dmg",
     "windowsSize": "3,9 МБ",
     "macSize": "10,1 МБ"
   }
